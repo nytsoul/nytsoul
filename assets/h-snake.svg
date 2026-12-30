@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 70" width="900" height="70" role="img" aria-label="THE SERPENT REEL">
+<style>.l{stroke-dasharray:200;animation:d 5s ease-in-out infinite alternate}@keyframes d{0%{stroke-dashoffset:200}40%,100%{stroke-dashoffset:0}}
+.s{animation:f 2s steps(4) infinite}@keyframes f{50%{opacity:.55}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="190" y="8" width="520" height="54" rx="4" fill="#17120c" stroke="#b8955a"/><rect x="196" y="14" width="508" height="42" fill="none" stroke="#b8955a" stroke-opacity=".4"/>
+<path class="l" d="M180 35H10M720 35H890" stroke="#b8955a" stroke-width="2"/>
+<g fill="#b8955a" class="s"><path d="M220 28l7 7-7 7-7-7zM680 28l7 7-7 7-7-7z"/></g>
+<text x="450" y="43" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="23" letter-spacing="5" fill="#f1e3c2">THE SERPENT REEL</text></svg>
