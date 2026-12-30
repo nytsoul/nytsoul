@@ -49,13 +49,13 @@
     <!-- Index & Category Tag -->
     <text class="mono" x="94" y="39" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="#8B5CF6">03 // AI · INTELLIGENT SYSTEMS</text>
 
-    <!-- Live Pill -->
+    <!-- Status Pill -->
     <rect x="364" y="22" width="56" height="20" rx="10" fill="#071328" stroke="#8B5CF6" stroke-opacity="0.6" stroke-width="1"/>
     <circle class="pulse" cx="376" cy="32" r="3" fill="#38BDF8" filter="url(#pglow)"/>
     <text class="mono" x="385" y="35.5" font-size="9.5" font-weight="700" fill="#E0F7FF">LIVE</text>
 
     <!-- Project Title -->
-    <text class="sans" x="94" y="74" font-size="26" font-weight="800" letter-spacing="2.5" fill="#E0F7FF">COGNIRAD</text>
+    <text class="sans" x="94" y="74" font-size="26" font-weight="800" letter-spacing="2.2" fill="#E0F7FF">COGNIRAD</text>
 
     <!-- Animated Bottom Accent Trace -->
     <line x1="94" y1="90" x2="418" y2="90" stroke="#102A43" stroke-width="1.5"/>

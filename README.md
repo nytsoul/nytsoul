@@ -146,15 +146,15 @@ I enjoy exploring ideas, learning new technologies and turning concepts into wor
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://www.incogvia.in/"><img width="100%" src="assets/proj-incogvia.svg" alt="INCOGVIA — Web &amp; Digital Solutions"/></a>
+<a href="https://github.com/nytsoul/Algorithms-web"><img width="100%" src="assets/proj-algorithms.svg" alt="ALGORITHMS WEB — Interactive DSA &amp; Algorithm Visualizer"/></a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/WEB-DIGITAL%20SOLUTIONS-06B6D4?style=flat-square" alt="Web project"/>
+<img src="https://img.shields.io/badge/ALGORITHMS-DSA%20VISUALIZER-06B6D4?style=flat-square" alt="Algorithms project"/>
 
-A digital venture focused on creating useful web experiences and technology solutions.
+An interactive web platform for visualizing data structures and algorithms with quizzes and AI-powered helpers.
 
-<a href="https://www.incogvia.in/"><strong>↗ VISIT INCOGVIA</strong></a>
+<a href="https://github.com/nytsoul/Algorithms-web"><strong>↗ EXPLORE ALGORITHMS WEB</strong></a>
 
 </td>
 <td width="50%" valign="top">
