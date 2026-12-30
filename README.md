@@ -176,13 +176,13 @@ A project exploring AI-assisted approaches to digital security.
 
 <br/>
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=nytsoul&show_icons=true&include_all_commits=true&hide_border=true&bg_color=080D1B&title_color=67E8F9&icon_color=A78BFA&text_color=C9D5E5" alt="GitHub stats"/>
+<img height="175" src="https://github-readme-stats-fast.vercel.app/api?username=nytsoul&show_icons=true&include_all_commits=true&hide_border=true&bg_color=080D1B&title_color=67E8F9&icon_color=A78BFA&text_color=C9D5E5" alt="GitHub stats"/>
 
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nytsoul&layout=compact&langs_count=8&hide_border=true&bg_color=080D1B&title_color=67E8F9&text_color=C9D5E5" alt="Most used languages"/>
+<img height="175" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=nytsoul&layout=compact&langs_count=8&hide_border=true&bg_color=080D1B&title_color=67E8F9&text_color=C9D5E5" alt="Most used languages"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=nytsoul&hide_border=true&background=080D1B&ring=67E8F9&fire=A78BFA&currStreakLabel=67E8F9&sideLabels=C9D5E5&dates=94A3B8" alt="GitHub contribution streak"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=nytsoul&hide_border=true&background=080D1B&ring=67E8F9&fire=A78BFA&currStreakLabel=67E8F9&currStreakNum=E0F7FF&sideNums=E0F7FF&sideLabels=C9D5E5&dates=94A3B8" alt="GitHub contribution streak"/>
 
 </div>
 
