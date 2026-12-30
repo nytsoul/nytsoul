@@ -1,10 +1,10 @@
 <div align="center">
 
-<img width="100%" src="assets/hero-banner.svg" alt="NESHUN R — Engineer, Builder, Innovator"/>
+<img width="100%" src="assets/hero-banner.svg" alt="NESHUN R — AI &amp; Full-Stack Architecture"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=900&color=67E8F9&center=true&vCenter=true&width=760&height=52&lines=Computer+Science+Engineering+Student;AI+Developer+%7C+Full+Stack+Developer;Building+intelligent+and+useful+digital+products;Turning+ideas+into+real-world+solutions" alt="Computer Science Engineering Student | AI Developer | Full Stack Developer"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=850&color=67E8F9&center=true&vCenter=true&width=760&height=52&lines=Computer+Science+Engineering+Student;AI+Developer;Full+Stack+Developer;Digital+Product+Builder;Turning+Ideas+Into+Reality" alt="Computer Science Engineering Student | AI Developer | Full Stack Developer | Digital Product Builder | Turning Ideas Into Reality"/>
 
 <br/>
 
@@ -31,7 +31,7 @@
 
 <table>
 <tr>
-<td width="60%" valign="top">
+<td width="54%" valign="top">
 
 ### Hey, I'm Neshun 👋
 
@@ -45,18 +45,18 @@ I enjoy exploring ideas, learning new technologies and turning concepts into wor
 - ⚙️ Software engineering and product building
 - 🌱 Always learning and experimenting
 
-> I believe the best way to learn technology is to build something meaningful with it.
+> *"I believe the best way to learn technology is to build something meaningful with it."*
 
 </td>
-<td width="40%" valign="middle">
+<td width="46%" valign="middle">
 
 <div align="center">
 
-<img width="100%" src="assets/terminal.svg" alt="Animated developer terminal simulation: INITIALIZING, BUILDING, DEPLOYING, ONLINE"/>
+<img width="100%" src="assets/mascot-stage.svg" alt="Neshun 3D Developer Mascot — Coding, Thinking, Debugging, Deployed Successfully, Sleep Mode, Learning"/>
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" alt="GitHub"/>
+<a href="https://github.com/nytsoul"><img src="assets/github-orb.svg" width="46" alt="GitHub"/></a>
 
 </div>
 
