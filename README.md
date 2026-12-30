@@ -1,168 +1,125 @@
+<!-- NESHUN R | GitHub Profile README -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:080B16,50:142B4A,100:3730A3&text=NESHUN%20R&fontColor=E0F7FF&fontSize=65&fontAlignY=45&animation=fadeIn&stroke=38BDF8&strokeWidth=1" alt="Neshun R banner"/>
+  <img width="100%" alt="NESHUN R â€” Developer and innovator" src="https://capsule-render.vercel.app/api?type=waving&amp;animation=fadeIn&amp;height=230&amp;color=0:080B16,45:142B4A,100:3730A3&amp;text=NESHUN%20R&amp;fontColor=E0F7FF&amp;fontSize=72&amp;fontAlignY=40&amp;desc=CODE%20%2F%20CREATE%20%2F%20IMPACT&amp;descAlignY=62&amp;descSize=15"/>
 
-### Computer Science Engineering Student · AI Developer · Full Stack Developer
+  <a href="https://nytsoul.vercel.app/">
+    <img alt="Animated developer introduction" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=21&amp;duration=2800&amp;pause=850&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=68&amp;lines=Hey%2C+I%27m+Neshun+%F0%9F%91%8B;Computer+Science+Engineering+Student;Building+with+AI+%2B+Full+Stack;Turning+ideas+into+real+products;Learn.+Experiment.+Create."/>
+  </a>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=I+build+things+that+solve+problems.;Exploring+the+intersection+of+AI+and+software.;From+an+idea+to+a+working+product.;Learn.+Experiment.+Create." alt="Animated introduction"/>
+  <p><strong>AI Developer &nbsp;Â·&nbsp; Full Stack Developer &nbsp;Â·&nbsp; Product Builder</strong></p>
 
-<br/>
+  <a href="https://nytsoul.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-0891B2?style=for-the-badge&amp;logo=vercel&amp;logoColor=white"/></a>
+  <a href="https://github.com/nytsoul"><img alt="GitHub" src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/neshun-r-309b1b37b/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"/></a>
+  <a href="mailto:neshun7413@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-7C3AED?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"/></a>
 
-<a href="https://nytsoul.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://github.com/nytsoul"><img src="https://img.shields.io/badge/GITHUB-151B2B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/neshun-r-309b1b37b/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:neshun7413@gmail.com"><img src="https://img.shields.io/badge/CONTACT-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <br/><br/>
 
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=nytsoul&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS" alt="Profile views"/>
+  <img alt="Profile visits" src="https://komarev.com/ghpvc/?username=nytsoul&amp;style=flat-square&amp;color=0891B2&amp;label=PROFILE+VIEWS"/>
 
 </div>
 
 ---
 
-<div align="center">
-
-## 01 — THE DEVELOPER
-
-*Curiosity drives innovation. Code brings ideas to life.*
-
-</div>
+## About Me
 
 <table>
 <tr>
-<td width="60%" valign="top">
+<td width="62%" valign="top">
 
-### Hey, I'm Neshun 👋
+I'm **Neshun R**, a Computer Science Engineering student passionate about artificial intelligence, full-stack development, and building meaningful digital products.
 
-I'm a Computer Science Engineering student interested in building intelligent applications and meaningful digital products.
-
-I enjoy working across frontend, backend and AI-oriented development, turning ideas into practical solutions.
-
-- 🎓 Computer Science Engineering
-- 💻 Full Stack Development
-- 🧠 Artificial Intelligence
-- 🌐 Web Technologies
-- 🚀 Product Building & Innovation
-
-**My philosophy**
+- ðŸ§  Exploring AI-powered applications and intelligent systems.
+- âš¡ Building across frontend and backend development.
+- ðŸŒ± Learning through experimentation and real-world projects.
+- ðŸ¤ Interested in open-source collaboration and innovation.
 
 > Don't just learn technology. Use it to create something that matters.
 
 </td>
-<td width="40%" valign="center">
+<td width="38%" valign="top">
 
-<div align="center">
+**DEVELOPER STATUS**
 
-<img width="150" src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub"/>
-
-### CURRENT MODE
-
-```text
-STATUS   : BUILDING
-FOCUS    : AI + SOFTWARE
-MINDSET  : ALWAYS LEARNING
-MISSION  : CREATE IMPACT
+```yaml
+name: Neshun R
+alias: nytsoul
+status: building
+focus: AI + software
+mindset: always learning
+mission: create impact
 ```
 
-</div>
 </td>
 </tr>
 </table>
 
 ---
 
+## My Technology Stack
+
 <div align="center">
 
-## 02 — MY TECHNOLOGY UNIVERSE
-
-*Tools I use to turn ideas into products.*
+| Frontend | Backend & Languages |
+| :---: | :---: |
+| <img alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Bootstrap" src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap&amp;theme=dark&amp;perline=4"/> | <img alt="Node.js, Express, Python, Java, C, C++" src="https://skillicons.dev/icons?i=nodejs,express,python,java,c,cpp&amp;theme=dark&amp;perline=4"/> |
+| **Databases** | **Development Tools** |
+| <img alt="MySQL, MongoDB, PostgreSQL, SQLite, Supabase" src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,sqlite,supabase&amp;theme=dark&amp;perline=4"/> | <img alt="Git, GitHub, VS Code, Linux, Postman, Vercel" src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman,vercel&amp;theme=dark&amp;perline=4"/> |
 
 </div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 01 / FRONTEND
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap&theme=dark" alt="Frontend technologies"/>
-
-### 02 / BACKEND
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,java,c,cpp&theme=dark" alt="Backend technologies"/>
-
-</td>
-<td width="50%" valign="top">
-
-### 03 / DATABASES
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,sqlite,supabase&theme=dark" alt="Database technologies"/>
-
-### 04 / DEVELOPMENT TOOLS
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman,vercel&theme=dark" alt="Development tools"/>
-
-</td>
-</tr>
-</table>
 
 ---
 
-<div align="center">
-
-## 03 — SELECTED WORKS
-
-*Ideas, experiments and digital products.*
-
-</div>
+## Selected Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🌐 Incogvia
+### ðŸŒ Incogvia
 
-<sub>DIGITAL EXPERIENCES</sub>
+**Digital Experiences**
 
-A digital venture focused on creating useful web experiences and technology solutions.
+A digital venture creating useful web experiences and technology solutions.
 
-<a href="https://www.incogvia.in/">EXPLORE PROJECT ↗</a>
+<a href="https://www.incogvia.in/"><img alt="Explore Incogvia" src="https://img.shields.io/badge/EXPLORE%20INCOGVIA-0891B2?style=for-the-badge&amp;logo=vercel&amp;logoColor=white"/></a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🌱 Agroverse
+### ðŸŒ± Agroverse
 
-<sub>AGRITECH</sub>
+**AgriTech**
 
-An agriculture-oriented digital project exploring technology-driven solutions for farming.
+A digital project exploring technology-driven solutions for agriculture and farming.
 
-<a href="https://agroverse-teal.vercel.app/">EXPLORE PROJECT ↗</a>
+<a href="https://agroverse-teal.vercel.app/"><img alt="Explore Agroverse" src="https://img.shields.io/badge/EXPLORE%20AGROVERSE-15803D?style=for-the-badge&amp;logo=vercel&amp;logoColor=white"/></a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 Cognirad
+### ðŸ§  Cognirad
 
-<sub>AI & INTELLIGENT SYSTEMS</sub>
+**AI & Intelligent Systems**
 
 An AI-oriented project exploring intelligent digital experiences.
 
-<a href="https://cognirad.vercel.app/">EXPLORE PROJECT ↗</a>
+<a href="https://cognirad.vercel.app/"><img alt="Explore Cognirad" src="https://img.shields.io/badge/EXPLORE%20COGNIRAD-7C3AED?style=for-the-badge&amp;logo=vercel&amp;logoColor=white"/></a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🛡️ GuardAI
+### ðŸ›¡ï¸ GuardAI
 
-<sub>AI & SECURITY</sub>
+**AI & Security**
 
 A project exploring AI-assisted approaches to digital security.
 
-<a href="https://guard-ai-snowy.vercel.app/">EXPLORE PROJECT ↗</a>
+<a href="https://guard-ai-snowy.vercel.app/"><img alt="Explore GuardAI" src="https://img.shields.io/badge/EXPLORE%20GUARDAI-4338CA?style=for-the-badge&amp;logo=vercel&amp;logoColor=white"/></a>
 
 </td>
 </tr>
@@ -170,105 +127,52 @@ A project exploring AI-assisted approaches to digital security.
 
 ---
 
+## GitHub Analytics
+
 <div align="center">
 
-## 04 — GITHUB ANALYTICS
-
-*My development activity, measured through GitHub.*
-
-<br/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nytsoul&show_icons=true&hide_border=true&bg_color=0B1020&title_color=38BDF8&icon_color=A78BFA&text_color=CBD5E1&include_all_commits=true" alt="GitHub statistics"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nytsoul&layout=compact&hide_border=true&bg_color=0B1020&title_color=38BDF8&text_color=CBD5E1&langs_count=8" alt="Most used languages"/>
+<img width="49%" alt="GitHub contribution statistics for nytsoul" src="https://github-readme-stats.vercel.app/api?username=nytsoul&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0B1020&amp;title_color=38BDF8&amp;icon_color=A78BFA&amp;text_color=CBD5E1&amp;include_all_commits=true"/>
+<img width="49%" alt="Most-used languages for nytsoul" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nytsoul&amp;layout=compact&amp;hide_border=true&amp;bg_color=0B1020&amp;title_color=38BDF8&amp;text_color=CBD5E1&amp;langs_count=8"/>
 
 <br/><br/>
 
-<img width="65%" src="https://streak-stats.demolab.com?user=nytsoul&theme=transparent&hide_border=true&background=0B1020&ring=38BDF8&fire=A78BFA&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=64748B" alt="GitHub streak"/>
-
-</div>
-
----
-
-<div align="center">
-
-## 05 — CONTRIBUTION TIMELINE
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nytsoul&bg_color=0B1020&color=CBD5E1&line=38BDF8&point=A78BFA&area=true&area_color=172554&hide_border=true&custom_title=CODE%20%7C%20CREATE%20%7C%20CONTRIBUTE" alt="GitHub contribution activity"/>
-
-</div>
-
----
-
-<div align="center">
-
-## 06 — BEYOND THE CODE
-
-*Three principles behind my development journey.*
-
-</div>
-
-<table>
-<tr>
-<td width="33%" align="center">
-
-### 🧠
-
-**EXPLORE**
-
-New technologies and intelligent systems.
-
-</td>
-<td width="33%" align="center">
-
-### ⚡
-
-**BUILD**
-
-Practical products and useful solutions.
-
-</td>
-<td width="33%" align="center">
-
-### 🚀
-
-**GROW**
-
-Improve, experiment and collaborate.
-
-</td>
-</tr>
-</table>
-
-### Currently interested in
-
-- AI-powered applications and machine learning.
-- Scalable full-stack architecture.
-- Innovative software products.
-- Open-source development and collaboration.
-
----
-
-<div align="center">
-
-## 07 — LET'S CONNECT
-
-*Good ideas become better when people build together.*
-
-<br/>
-
-<a href="https://nytsoul.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit%20My%20Website-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-
-<a href="https://www.linkedin.com/in/neshun-r-309b1b37b/"><img src="https://img.shields.io/badge/LINKEDIN-Lets%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-
-<a href="mailto:neshun7413@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Say%20Hello-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<img width="72%" alt="GitHub contribution streak for nytsoul" src="https://streak-stats.demolab.com?user=nytsoul&amp;hide_border=true&amp;background=0B1020&amp;ring=38BDF8&amp;fire=A78BFA&amp;currStreakLabel=38BDF8&amp;currStreakNum=E0F7FF&amp;sideNums=E0F7FF&amp;sideLabels=CBD5E1&amp;dates=94A3B8"/>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:3730A3,50:142B4A,100:080B16&fontColor=E0F7FF" alt="Footer"/>
+<img width="100%" alt="GitHub activity graph for nytsoul" src="https://github-readme-activity-graph.vercel.app/graph?username=nytsoul&amp;bg_color=0B1020&amp;color=CBD5E1&amp;line=38BDF8&amp;point=A78BFA&amp;area=true&amp;area_color=172554&amp;hide_border=true&amp;custom_title=CODE%20%2F%20CREATE%20%2F%20CONTRIBUTE"/>
 
-### DREAM BIG · BUILD SMART · MAKE AN IMPACT
+</div>
 
-<sub>Designed and developed by Neshun R · © 2026</sub>
+---
+
+## Contribution Snake
+
+<!-- Run .github/workflows/snake.yml once to generate the two files on the output branch. -->
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nytsoul/nytsoul/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nytsoul/nytsoul/output/github-contribution-grid-snake.svg"/>
+  <img width="100%" alt="Animated snake moving through my GitHub contributions" src="https://raw.githubusercontent.com/nytsoul/nytsoul/output/github-contribution-grid-snake.svg"/>
+</picture>
+
+</div>
+
+---
+
+## Let's Connect
+
+<div align="center">
+
+<img alt="Animated collaboration message" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=18&amp;duration=2500&amp;pause=900&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=600&amp;height=50&amp;lines=Have+an+interesting+idea%3F;Let%27s+build+something+together.;Dream+big.+Build+smart.+Make+an+impact."/>
+
+<a href="https://nytsoul.vercel.app/"><img alt="Visit my portfolio" src="https://img.shields.io/badge/Visit%20My%20Portfolio-0891B2?style=for-the-badge&amp;logo=vercel&amp;logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/neshun-r-309b1b37b/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"/></a>
+<a href="mailto:neshun7413@gmail.com"><img alt="Send me an email" src="https://img.shields.io/badge/Say%20Hello-7C3AED?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"/></a>
+
+<br/><br/>
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;height=115&amp;section=footer&amp;color=0:3730A3,50:142B4A,100:080B16"/>
 
 </div>
