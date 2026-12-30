@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 236" width="420" height="236" role="img" aria-label="Animated developer terminal status simulation">
+  <defs>
+    <linearGradient id="termBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.75"/>
+    </linearGradient>
+
+    <linearGradient id="topBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1528"/>
+      <stop offset="100%" stop-color="#111C38"/>
+    </linearGradient>
+
+    <clipPath id="cmd1Smooth">
+      <rect class="type1" x="34" y="54" width="0" height="22"/>
+    </clipPath>
+    <clipPath id="cmd2Smooth">
+      <rect class="type2" x="34" y="106" width="0" height="22"/>
+    </clipPath>
+    <clipPath id="cmd3Smooth">
+      <rect class="type3" x="34" y="154" width="0" height="22"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+    .type1 { animation: t1 10s steps(6, end) infinite; }
+    .type2 { animation: t2 10s steps(13, end) infinite; }
+    .type3 { animation: t3 10s steps(14, end) infinite; }
+    .out1 { animation: o1 10s ease-out infinite; }
+    .out2 { animation: o2 10s ease-out infinite; }
+    .cur1 { animation: c1x 10s steps(6, end) infinite, c1vis 10s linear infinite, curBlink 0.75s steps(1) infinite; }
+    .cur2 { animation: c2x 10s steps(13, end) infinite, c2vis 10s linear infinite, curBlink 0.75s steps(1) infinite; }
+    .cur3 { animation: c3x 10s steps(14, end) infinite, c3vis 10s linear infinite, curBlink 0.75s steps(1) infinite; }
+
+    .st1 { animation: s1 10s linear infinite; }
+    .st2 { animation: s2 10s linear infinite; }
+    .st3 { animation: s3 10s linear infinite; }
+    .st4 { animation: s4 10s linear infinite; }
+
+    @keyframes t1 {
+      0%, 2% { width: 0px; }
+      11%, 94% { width: 48px; }
+      97%, 100% { width: 0px; }
+    }
+    @keyframes t2 {
+      0%, 20% { width: 0px; }
+      34%, 94% { width: 104px; }
+      97%, 100% { width: 0px; }
+    }
+    @keyframes t3 {
+      0%, 44% { width: 0px; }
+      58%, 94% { width: 112px; }
+      97%, 100% { width: 0px; }
+    }
+    @keyframes c1x {
+      0%, 2% { transform: translateX(34px); }
+      11%, 100% { transform: translateX(85px); }
+    }
+    @keyframes c2x {
+      0%, 20% { transform: translateX(34px); }
+      34%, 100% { transform: translateX(141px); }
+    }
+    @keyframes c3x {
+      0%, 44% { transform: translateX(34px); }
+      58%, 100% { transform: translateX(149px); }
+    }
+    @keyframes c1vis {
+      0%, 19% { visibility: visible; }
+      20%, 100% { visibility: hidden; }
+    }
+    @keyframes c2vis {
+      0%, 19% { visibility: hidden; }
+      20%, 43% { visibility: visible; }
+      44%, 100% { visibility: hidden; }
+    }
+    @keyframes c3vis {
+      0%, 43% { visibility: hidden; }
+      44%, 95% { visibility: visible; }
+      96%, 100% { visibility: hidden; }
+    }
+    @keyframes o1 {
+      0%, 12% { opacity: 0; }
+      15%, 93% { opacity: 1; }
+      97%, 100% { opacity: 0; }
+    }
+    @keyframes o2 {
+      0%, 35% { opacity: 0; }
+      38%, 93% { opacity: 1; }
+      97%, 100% { opacity: 0; }
+    }
+    @keyframes curBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    @keyframes s1 {
+      0%, 23% { opacity: 1; }
+      25%, 100% { opacity: 0; }
+    }
+    @keyframes s2 {
+      0%, 24% { opacity: 0; }
+      25%, 48% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes s3 {
+      0%, 49% { opacity: 0; }
+      50%, 73% { opacity: 1; }
+      75%, 100% { opacity: 0; }
+    }
+    @keyframes s4 {
+      0%, 74% { opacity: 0; }
+      75%, 95% { opacity: 1; }
+      97%, 100% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+      .type1, .type2, .type3 { width: 140px !important; }
+      .out1, .out2, .st4 { opacity: 1 !important; }
+      .st1, .st2, .st3 { opacity: 0 !important; }
+      .cur1, .cur2 { visibility: hidden !important; }
+      .cur3 { visibility: visible !important; transform: translateX(149px) !important; }
+    }
+  </style>
+
+  <!-- Terminal Frame -->
+  <rect x="1" y="1" width="418" height="234" rx="12" fill="#050816" stroke="url(#termBorder)" stroke-width="1.5"/>
+
+  <!-- Top Bar -->
+  <path d="M2,13 A11,11 0 0,1 13,2 L407,2 A11,11 0 0,1 418,13 L418,34 L2,34 Z" fill="url(#topBar)"/>
+  <line x1="2" y1="34" x2="418" y2="34" stroke="#102A43" stroke-width="1"/>
+
+  <!-- Window Dots -->
+  <circle cx="22" cy="18" r="4.5" fill="#06B6D4" opacity="0.9"/>
+  <circle cx="38" cy="18" r="4.5" fill="#38BDF8" opacity="0.9"/>
+  <circle cx="54" cy="18" r="4.5" fill="#8B5CF6" opacity="0.9"/>
+
+  <text class="mono" x="210" y="22" text-anchor="middle" font-size="11" fill="#94A3B8">nytsoul@ai-lab: ~</text>
+
+  <!-- Command 1 -->
+  <text class="mono" x="18" y="69" font-size="13" font-weight="700" fill="#06B6D4">$</text>
+  <g clip-path="url(#cmd1Smooth)">
+    <text class="mono" x="34" y="69" font-size="13" font-weight="600" textLength="48" lengthAdjust="spacingAndGlyphs" fill="#E0F7FF">whoami</text>
+  </g>
+  <text class="mono out1" x="34" y="90" font-size="12" fill="#67E8F9">→ neshun-r :: ai &amp; full-stack</text>
+
+  <!-- Command 2 -->
+  <text class="mono" x="18" y="121" font-size="13" font-weight="700" fill="#38BDF8">$</text>
+  <g clip-path="url(#cmd2Smooth)">
+    <text class="mono" x="34" y="121" font-size="13" font-weight="600" textLength="104" lengthAdjust="spacingAndGlyphs" fill="#E0F7FF">cat focus.txt</text>
+  </g>
+  <text class="mono out2" x="34" y="142" font-size="12" fill="#C4B5FD">→ intelligent apps · web systems</text>
+
+  <!-- Command 3 -->
+  <text class="mono" x="18" y="169" font-size="13" font-weight="700" fill="#8B5CF6">$</text>
+  <g clip-path="url(#cmd3Smooth)">
+    <text class="mono" x="34" y="169" font-size="13" font-weight="600" textLength="112" lengthAdjust="spacingAndGlyphs" fill="#E0F7FF">./deploy --now</text>
+  </g>
+
+  <!-- Blinking Terminal Cursors -->
+  <rect class="cur1" x="0" y="56" width="8" height="15" rx="1.5" fill="#06B6D4"/>
+  <rect class="cur2" x="0" y="108" width="8" height="15" rx="1.5" fill="#38BDF8"/>
+  <rect class="cur3" x="0" y="156" width="8" height="15" rx="1.5" fill="#8B5CF6"/>
+
+  <!-- Rotating Status Pill -->
+  <rect x="18" y="188" width="384" height="34" rx="8" fill="#0B162C" stroke="#102A43" stroke-width="1"/>
+
+  <g class="st1">
+    <circle cx="36" cy="205" r="4.5" fill="#38BDF8"/>
+    <text class="mono" x="50" y="209" font-size="12" font-weight="700" letter-spacing="1.2" fill="#38BDF8">STATUS: INITIALIZING...</text>
+  </g>
+  <g class="st2" opacity="0">
+    <circle cx="36" cy="205" r="4.5" fill="#06B6D4"/>
+    <text class="mono" x="50" y="209" font-size="12" font-weight="700" letter-spacing="1.2" fill="#67E8F9">STATUS: BUILDING...</text>
+  </g>
+  <g class="st3" opacity="0">
+    <circle cx="36" cy="205" r="4.5" fill="#8B5CF6"/>
+    <text class="mono" x="50" y="209" font-size="12" font-weight="700" letter-spacing="1.2" fill="#C4B5FD">STATUS: DEPLOYING...</text>
+  </g>
+  <g class="st4" opacity="0">
+    <circle cx="36" cy="205" r="4.5" fill="#22D3EE"/>
+    <text class="mono" x="50" y="209" font-size="12" font-weight="700" letter-spacing="1.2" fill="#E0F7FF">STATUS: ONLINE ✓</text>
+  </g>
+</svg>

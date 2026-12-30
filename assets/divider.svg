@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 24" width="900" height="24" role="img" aria-label="Animated gradient divider">
+  <defs>
+    <linearGradient id="trackGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#102A43" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#102A43" stop-opacity="0.8"/>
+      <stop offset="80%" stop-color="#102A43" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#102A43" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="pulseBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#8B5CF6" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="beamGlow" x="-20%" y="-200%" width="140%" height="500%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .runner { animation: slideBeam 4.4s ease-in-out infinite; }
+    .node { animation: nodePulse 2.2s ease-in-out infinite; }
+    @keyframes slideBeam {
+      0% { transform: translateX(-220px); opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { transform: translateX(920px); opacity: 0; }
+    }
+    @keyframes nodePulse {
+      0%, 100% { opacity: 0.5; }
+      50% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <!-- Base Track -->
+  <line x1="20" y1="12" x2="880" y2="12" stroke="url(#trackGrad)" stroke-width="1.5"/>
+
+  <!-- Moving Gradient Beam -->
+  <rect class="runner" x="0" y="10.75" width="200" height="2.5" rx="1.25" fill="url(#pulseBeam)" filter="url(#beamGlow)"/>
+
+  <!-- Center Node -->
+  <path class="node" d="M450,6 L456,12 L450,18 L444,12 Z" fill="#38BDF8" filter="url(#beamGlow)"/>
+</svg>

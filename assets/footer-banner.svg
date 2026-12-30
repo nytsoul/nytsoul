@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="Animated wave and particle footer">
+  <defs>
+    <linearGradient id="fWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.72"/>
+      <stop offset="48%" stop-color="#312E81" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#050816" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <linearGradient id="fWave2" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#102A43" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#050816" stop-opacity="0.92"/>
+    </linearGradient>
+
+    <linearGradient id="fLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.15"/>
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#8B5CF6" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.15"/>
+    </linearGradient>
+
+    <filter id="fGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="fClip">
+      <rect width="1200" height="150" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .fp1 { animation: fRise 6.5s linear infinite; }
+    .fp2 { animation: fRise 8.5s linear infinite -2.5s; }
+    .fp3 { animation: fRise 7.5s linear infinite -4.5s; }
+    .fp4 { animation: fRise 9.5s linear infinite -1.2s; }
+    @keyframes fRise {
+      0% { transform: translateY(25px); opacity: 0; }
+      20% { opacity: 0.85; }
+      80% { opacity: 0.65; }
+      100% { transform: translateY(-95px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <g clip-path="url(#fClip)">
+    <!-- Subtle Midnight Base Glow -->
+    <rect width="1200" height="150" fill="#050816" fill-opacity="0"/>
+
+    <!-- Floating Particles -->
+    <g filter="url(#fGlow)">
+      <circle class="fp1" cx="140" cy="122" r="2.3" fill="#67E8F9"/>
+      <circle class="fp2" cx="280" cy="128" r="1.9" fill="#8B5CF6"/>
+      <circle class="fp3" cx="430" cy="118" r="2.6" fill="#38BDF8"/>
+      <circle class="fp4" cx="590" cy="126" r="2.1" fill="#E0F7FF"/>
+      <circle class="fp1" cx="760" cy="120" r="2.5" fill="#06B6D4"/>
+      <circle class="fp2" cx="915" cy="130" r="2.0" fill="#A78BFA"/>
+      <circle class="fp3" cx="1065" cy="122" r="2.4" fill="#38BDF8"/>
+    </g>
+
+    <!-- Back Wave -->
+    <path fill="url(#fWave2)">
+      <animate attributeName="d" dur="18s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"
+        values="M0,78 C240,42 480,108 740,68 C960,34 1090,92 1200,64 L1200,150 L0,150 Z;
+                M0,62 C260,98 520,38 780,76 C990,104 1110,46 1200,74 L1200,150 L0,150 Z;
+                M0,78 C240,42 480,108 740,68 C960,34 1090,92 1200,64 L1200,150 L0,150 Z"/>
+    </path>
+
+    <!-- Front Wave -->
+    <path fill="url(#fWave1)">
+      <animate attributeName="d" dur="14s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"
+        values="M0,90 C280,122 490,52 760,88 C980,118 1100,62 1200,86 L1200,150 L0,150 Z;
+                M0,76 C220,48 510,118 780,74 C980,44 1090,102 1200,76 L1200,150 L0,150 Z;
+                M0,90 C280,122 490,52 760,88 C980,118 1100,62 1200,86 L1200,150 L0,150 Z"/>
+    </path>
+
+    <!-- Glowing Crest -->
+    <path fill="none" stroke="url(#fLine)" stroke-width="1.6">
+      <animate attributeName="d" dur="14s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"
+        values="M0,90 C280,122 490,52 760,88 C980,118 1100,62 1200,86;
+                M0,76 C220,48 510,118 780,74 C980,44 1090,102 1200,76;
+                M0,90 C280,122 490,52 760,88 C980,118 1100,62 1200,86"/>
+    </path>
+  </g>
+</svg>

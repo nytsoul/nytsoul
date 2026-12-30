@@ -1,8 +1,10 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,35:102A43,70:312E81,100:06B6D4&height=220&section=header&text=NESHUN%20R&fontSize=64&fontColor=E0F7FF&fontAlignY=38&desc=ENGINEER%20%7C%20BUILDER%20%7C%20INNOVATOR&descSize=15&descAlignY=60&animation=twinkling" alt="Animated Neshun R banner"/>
+<img width="100%" src="assets/hero-banner.svg" alt="NESHUN R — Engineer, Builder, Innovator"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2400&pause=700&color=67E8F9&center=true&vCenter=true&width=760&height=55&lines=Computer+Science+Engineering+Student;AI+Developer+%7C+Full+Stack+Developer;Building+intelligent+and+useful+digital+products;Turning+ideas+into+real-world+solutions" alt="Animated typing introduction"/>
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=900&color=67E8F9&center=true&vCenter=true&width=760&height=52&lines=Computer+Science+Engineering+Student;AI+Developer+%7C+Full+Stack+Developer;Building+intelligent+and+useful+digital+products;Turning+ideas+into+real-world+solutions" alt="Computer Science Engineering Student | AI Developer | Full Stack Developer"/>
 
 <br/>
 
@@ -17,11 +19,11 @@
 
 </div>
 
----
+<p align="center"><img width="100%" src="assets/divider.svg" alt=""/></p>
 
 <div align="center">
 
-## ◈  ABOUT ME
+<img width="100%" src="assets/heading-about.svg" alt="◈ ABOUT ME"/>
 
 *Curiosity is the starting point. Building is the journey.*
 
@@ -29,7 +31,7 @@
 
 <table>
 <tr>
-<td width="62%" valign="top">
+<td width="60%" valign="top">
 
 ### Hey, I'm Neshun 👋
 
@@ -46,13 +48,15 @@ I enjoy exploring ideas, learning new technologies and turning concepts into wor
 > I believe the best way to learn technology is to build something meaningful with it.
 
 </td>
-<td width="38%" valign="middle">
+<td width="40%" valign="middle">
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=1800&pause=500&color=A78BFA&center=true&vCenter=true&width=290&height=110&lines=%3E+INITIALIZING...;%3E+LOADING+IDEAS...;%3E+BUILDING+SOLUTIONS...;%3E+STATUS%3A+LEARNING" alt="Animated terminal status"/>
+<img width="100%" src="assets/terminal.svg" alt="Animated developer terminal simulation: INITIALIZING, BUILDING, DEPLOYING, ONLINE"/>
 
-<img src="https://skillicons.dev/icons?i=github&theme=dark" width="58" alt="GitHub"/>
+<br/>
+
+<img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" alt="GitHub"/>
 
 </div>
 
@@ -60,15 +64,20 @@ I enjoy exploring ideas, learning new technologies and turning concepts into wor
 </tr>
 </table>
 
-
----
+<p align="center"><img width="100%" src="assets/divider.svg" alt=""/></p>
 
 <div align="center">
 
-## ◈  Tech Stack & Engineering Toolkit
+<img width="100%" src="assets/heading-stack.svg" alt="◈ Tech Stack & Engineering Toolkit"/>
 
-### Languages
+<br/>
 
+<table>
+<tr>
+<td width="28%" valign="middle" align="center">
+<img width="100%" src="assets/cat-languages.svg" alt="Languages"/>
+</td>
+<td width="72%" valign="middle">
 <p>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
@@ -76,27 +85,40 @@ I enjoy exploring ideas, learning new technologies and turning concepts into wor
 <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart"/>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
 </p>
-
-### Frontend & UI Engineering
-
+</td>
+</tr>
+<tr>
+<td width="28%" valign="middle" align="center">
+<img width="100%" src="assets/cat-frontend.svg" alt="Frontend &amp; UI Engineering"/>
+</td>
+<td width="72%" valign="middle">
 <p>
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
 <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
 <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind"/>
 <img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion"/>
 <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=white" alt="GSAP"/>
-
-### Backend & Distributed Systems
-
+</p>
+</td>
+</tr>
+<tr>
+<td width="28%" valign="middle" align="center">
+<img width="100%" src="assets/cat-backend.svg" alt="Backend &amp; Distributed Systems"/>
+</td>
+<td width="72%" valign="middle">
 <p>
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
 <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/>
 <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask"/>
 </p>
-
-### Database & Cloud Infrastructure
-
+</td>
+</tr>
+<tr>
+<td width="28%" valign="middle" align="center">
+<img width="100%" src="assets/cat-database.svg" alt="Database &amp; Cloud Infrastructure"/>
+</td>
+<td width="72%" valign="middle">
 <p>
 <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
 <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase"/>
@@ -104,12 +126,17 @@ I enjoy exploring ideas, learning new technologies and turning concepts into wor
 <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase"/>
 <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
 </p>
+</td>
+</tr>
+</table>
 
----
+</div>
+
+<p align="center"><img width="100%" src="assets/divider.svg" alt=""/></p>
 
 <div align="center">
 
-## ◈  FEATURED PROJECTS
+<img width="100%" src="assets/heading-projects.svg" alt="◈ FEATURED PROJECTS"/>
 
 *Selected experiments and products from my development journey.*
 
@@ -166,11 +193,11 @@ A project exploring AI-assisted approaches to digital security.
 </tr>
 </table>
 
----
+<p align="center"><img width="100%" src="assets/divider.svg" alt=""/></p>
 
 <div align="center">
 
-## ◈  GITHUB PERFORMANCE
+<img width="100%" src="assets/heading-stats.svg" alt="◈ GITHUB PERFORMANCE"/>
 
 *Live statistics from my public GitHub activity.*
 
@@ -184,13 +211,18 @@ A project exploring AI-assisted approaches to digital security.
 
 <img width="70%" src="https://streak-stats.demolab.com?user=nytsoul&hide_border=true&background=080D1B&ring=67E8F9&fire=A78BFA&currStreakLabel=67E8F9&currStreakNum=E0F7FF&sideNums=E0F7FF&sideLabels=C9D5E5&dates=94A3B8" alt="GitHub contribution streak"/>
 
+<br/><br/>
+
+<img width="65%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nytsoul&theme=tokyonight&bg_color=080D1B&title_color=67E8F9&text_color=C9D5E5&icon_color=A78BFA&chart_color=06B6D4&border_color=102A43" alt="GitHub contribution profile summary"/>
+<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=nytsoul&theme=tokyonight&utcOffset=5.5&bg_color=080D1B&title_color=67E8F9&text_color=C9D5E5&icon_color=A78BFA&chart_color=38BDF8&border_color=102A43" alt="Productive commit hours (IST)"/>
+
 </div>
 
----
+<p align="center"><img width="100%" src="assets/divider.svg" alt=""/></p>
 
 <div align="center">
 
-## ◈  CONTRIBUTION SNAKE
+<img width="100%" src="assets/heading-snake.svg" alt="◈ CONTRIBUTION SNAKE"/>
 
 *Watch the contribution snake move through my GitHub activity.*
 
@@ -198,21 +230,21 @@ A project exploring AI-assisted approaches to digital security.
 
 </div>
 
----
+<p align="center"><img width="100%" src="assets/divider.svg" alt=""/></p>
 
 <div align="center">
 
-## ◈  ACTIVITY TRANSMISSION
+<img width="100%" src="assets/heading-activity.svg" alt="◈ ACTIVITY TRANSMISSION"/>
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nytsoul&bg_color=080D1B&color=C9D5E5&line=22D3EE&point=A78BFA&area=true&area_color=172554&hide_border=true&custom_title=MY%20GITHUB%20ACTIVITY" alt="GitHub activity graph"/>
 
 </div>
 
----
+<p align="center"><img width="100%" src="assets/divider.svg" alt=""/></p>
 
 <div align="center">
 
-## ◈  WHAT DRIVES ME
+<img width="100%" src="assets/heading-drives.svg" alt="◈ WHAT DRIVES ME"/>
 
 </div>
 
@@ -248,11 +280,11 @@ Keep learning, improving and sharing.
 </tr>
 </table>
 
----
+<p align="center"><img width="100%" src="assets/divider.svg" alt=""/></p>
 
 <div align="center">
 
-## ◈  LET'S BUILD SOMETHING
+<img width="100%" src="assets/heading-connect.svg" alt="◈ LET'S BUILD SOMETHING"/>
 
 *Have an idea, an opportunity or an interesting problem? Let's connect.*
 
@@ -262,7 +294,7 @@ Keep learning, improving and sharing.
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:050816&height=140&section=footer&animation=twinkling" alt="Animated footer"/>
+<img width="100%" src="assets/footer-banner.svg" alt="Animated gradient wave and particle footer"/>
 
 ### `LEARN / BUILD / REPEAT`
 

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 54" width="900" height="54" role="img" aria-label="GITHUB PERFORMANCE">
+  <defs>
+    <linearGradient id="hg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="hl" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="hr" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .trace { stroke-dasharray: 220; animation: tr 4.8s ease-in-out infinite alternate; }
+    .dp { animation: dp 2.6s ease-in-out infinite; }
+    .tg { animation: tg 3.6s ease-in-out infinite; }
+    @keyframes tr { 0% { stroke-dashoffset: 180; opacity: 0.35; } 55%, 100% { stroke-dashoffset: 0; opacity: 1; } }
+    @keyframes dp { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+    @keyframes tg { 0%, 100% { opacity: 0.35; } 50% { opacity: 0.8; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <line class="trace" x1="20" y1="27" x2="204" y2="27" stroke="url(#hl)" stroke-width="1.8" stroke-linecap="round"/>
+  <line class="trace" x1="696" y1="27" x2="880" y2="27" stroke="url(#hr)" stroke-width="1.8" stroke-linecap="round"/>
+  <rect x="218" y="7" width="464" height="40" rx="10" fill="#050816" stroke="url(#hg)" stroke-width="1.5"/>
+  <path class="dp" d="M240,27 L246,21 L252,27 L246,33 Z" fill="#06B6D4"/>
+  <path class="dp" d="M648,27 L654,21 L660,27 L654,33 Z" fill="#38BDF8"/>
+  <text class="tg" x="450" y="33" text-anchor="middle" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="18" font-weight="700" letter-spacing="3.5" fill="#06B6D4" filter="url(#glow)">GITHUB PERFORMANCE</text>
+  <text x="450" y="33" text-anchor="middle" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="18" font-weight="700" letter-spacing="3.5" fill="#E0F7FF">GITHUB PERFORMANCE</text>
+</svg>
