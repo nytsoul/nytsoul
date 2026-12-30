@@ -1,21 +1,19 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:080B16,50:142B4A,100:3730A3&text=NESHUN%20R&fontColor=E0F7FF&fontSize=65&fontAlignY=45&animation=fadeIn&stroke=38BDF8&strokeWidth=1" alt="Neshun R banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,35:102A43,70:312E81,100:06B6D4&height=220&section=header&text=NESHUN%20R&fontSize=64&fontColor=E0F7FF&fontAlignY=38&desc=ENGINEER%20%7C%20BUILDER%20%7C%20INNOVATOR&descSize=15&descAlignY=60&animation=twinkling" alt="Animated Neshun R banner"/>
 
-### Computer Science Engineering Student · AI Developer · Full Stack Developer
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=I+build+things+that+solve+problems.;Exploring+the+intersection+of+AI+and+software.;From+an+idea+to+a+working+product.;Learn.+Experiment.+Create." alt="Animated introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2400&pause=700&color=67E8F9&center=true&vCenter=true&width=760&height=55&lines=Computer+Science+Engineering+Student;AI+Developer+%7C+Full+Stack+Developer;Building+intelligent+and+useful+digital+products;Turning+ideas+into+real-world+solutions" alt="Animated typing introduction"/>
 
 <br/>
 
-<a href="https://nytsoul.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://github.com/nytsoul"><img src="https://img.shields.io/badge/GITHUB-151B2B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/neshun-r-309b1b37b/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:neshun7413@gmail.com"><img src="https://img.shields.io/badge/CONTACT-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://nytsoul.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-Explore-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://github.com/nytsoul"><img src="https://img.shields.io/badge/GITHUB-Follow-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/neshun-r-309b1b37b/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:neshun7413@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=nytsoul&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=nytsoul&label=PROFILE%20VIEWS&color=06B6D4&style=for-the-badge" alt="Profile views"/>
 
 </div>
 
@@ -23,85 +21,40 @@
 
 <div align="center">
 
-## 01 — THE DEVELOPER
+## ◈  ABOUT ME
 
-*Curiosity drives innovation. Code brings ideas to life.*
+*Curiosity is the starting point. Building is the journey.*
 
 </div>
 
 <table>
 <tr>
-<td width="60%" valign="top">
+<td width="62%" valign="top">
 
 ### Hey, I'm Neshun 👋
 
-I'm a Computer Science Engineering student interested in building intelligent applications and meaningful digital products.
+I'm a Computer Science Engineering student passionate about building intelligent applications, modern web experiences and practical software products.
 
-I enjoy working across frontend, backend and AI-oriented development, turning ideas into practical solutions.
+I enjoy exploring ideas, learning new technologies and turning concepts into working solutions.
 
 - 🎓 Computer Science Engineering
-- 💻 Full Stack Development
-- 🧠 Artificial Intelligence
-- 🌐 Web Technologies
-- 🚀 Product Building & Innovation
+- 💻 Full-stack web development
+- 🧠 AI and machine learning exploration
+- ⚙️ Software engineering and product building
+- 🌱 Always learning and experimenting
 
-**My philosophy**
-
-> Don't just learn technology. Use it to create something that matters.
+> I believe the best way to learn technology is to build something meaningful with it.
 
 </td>
-<td width="40%" valign="center">
+<td width="38%" valign="middle">
 
 <div align="center">
 
-<img width="150" src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=1800&pause=500&color=A78BFA&center=true&vCenter=true&width=290&height=110&lines=%3E+INITIALIZING...;%3E+LOADING+IDEAS...;%3E+BUILDING+SOLUTIONS...;%3E+STATUS%3A+LEARNING" alt="Animated terminal status"/>
 
-### CURRENT MODE
-
-```text
-STATUS   : BUILDING
-FOCUS    : AI + SOFTWARE
-MINDSET  : ALWAYS LEARNING
-MISSION  : CREATE IMPACT
-```
+<img src="https://skillicons.dev/icons?i=github&theme=dark" width="58" alt="GitHub"/>
 
 </div>
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
-
-## 02 — MY TECHNOLOGY UNIVERSE
-
-*Tools I use to turn ideas into products.*
-
-</div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 01 / FRONTEND
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap&theme=dark" alt="Frontend technologies"/>
-
-### 02 / BACKEND
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,java,c,cpp&theme=dark" alt="Backend technologies"/>
-
-</td>
-<td width="50%" valign="top">
-
-### 03 / DATABASES
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,sqlite,supabase&theme=dark" alt="Database technologies"/>
-
-### 04 / DEVELOPMENT TOOLS
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman,vercel&theme=dark" alt="Development tools"/>
 
 </td>
 </tr>
@@ -111,9 +64,37 @@ MISSION  : CREATE IMPACT
 
 <div align="center">
 
-## 03 — SELECTED WORKS
+## ◈  TECHNOLOGY STACK
 
-*Ideas, experiments and digital products.*
+*My toolkit for designing, developing and shipping ideas.*
+
+<br/>
+
+### FRONTEND ENGINEERING
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap&theme=dark" alt="Frontend technology icons"/>
+
+### BACKEND & PROGRAMMING
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,java,c,cpp&theme=dark" alt="Backend technology icons"/>
+
+### DATABASE & CLOUD
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,sqlite,supabase,firebase&theme=dark" alt="Database and cloud technology icons"/>
+
+### AI & DEVELOPMENT TOOLS
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,git,github,vscode,linux,postman,vercel&theme=dark" alt="AI and developer tools"/>
+
+</div>
+
+---
+
+<div align="center">
+
+## ◈  FEATURED PROJECTS
+
+*Selected experiments and products from my development journey.*
 
 </div>
 
@@ -121,48 +102,48 @@ MISSION  : CREATE IMPACT
 <tr>
 <td width="50%" valign="top">
 
-### 🌐 Incogvia
+### 🌐 INCOGVIA
 
-<sub>DIGITAL EXPERIENCES</sub>
+<img src="https://img.shields.io/badge/WEB-DIGITAL%20SOLUTIONS-06B6D4?style=flat-square" alt="Web project"/>
 
 A digital venture focused on creating useful web experiences and technology solutions.
 
-<a href="https://www.incogvia.in/">EXPLORE PROJECT ↗</a>
+<a href="https://www.incogvia.in/">↗ VISIT INCOGVIA</a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🌱 Agroverse
+### 🌱 AGROVERSE
 
-<sub>AGRITECH</sub>
+<img src="https://img.shields.io/badge/AGRITECH-INNOVATION-16A34A?style=flat-square" alt="AgriTech project"/>
 
-An agriculture-oriented digital project exploring technology-driven solutions for farming.
+An agriculture-oriented project exploring technology-driven solutions for farming.
 
-<a href="https://agroverse-teal.vercel.app/">EXPLORE PROJECT ↗</a>
+<a href="https://agroverse-teal.vercel.app/">↗ EXPLORE AGROVERSE</a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 Cognirad
+### 🧠 COGNIRAD
 
-<sub>AI & INTELLIGENT SYSTEMS</sub>
+<img src="https://img.shields.io/badge/AI-INTELLIGENT%20SYSTEMS-8B5CF6?style=flat-square" alt="AI project"/>
 
 An AI-oriented project exploring intelligent digital experiences.
 
-<a href="https://cognirad.vercel.app/">EXPLORE PROJECT ↗</a>
+<a href="https://cognirad.vercel.app/">↗ EXPLORE COGNIRAD</a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🛡️ GuardAI
+### 🛡️ GUARDAI
 
-<sub>AI & SECURITY</sub>
+<img src="https://img.shields.io/badge/AI-SECURITY-0EA5E9?style=flat-square" alt="Security project"/>
 
 A project exploring AI-assisted approaches to digital security.
 
-<a href="https://guard-ai-snowy.vercel.app/">EXPLORE PROJECT ↗</a>
+<a href="https://guard-ai-snowy.vercel.app/">↗ EXPLORE GUARDAI</a>
 
 </td>
 </tr>
@@ -172,19 +153,19 @@ A project exploring AI-assisted approaches to digital security.
 
 <div align="center">
 
-## 04 — GITHUB ANALYTICS
+## ◈  GITHUB PERFORMANCE
 
-*My development activity, measured through GitHub.*
+*Live statistics from my public GitHub activity.*
 
 <br/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nytsoul&show_icons=true&hide_border=true&bg_color=0B1020&title_color=38BDF8&icon_color=A78BFA&text_color=CBD5E1&include_all_commits=true" alt="GitHub statistics"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=nytsoul&show_icons=true&include_all_commits=true&hide_border=true&bg_color=080D1B&title_color=67E8F9&icon_color=A78BFA&text_color=C9D5E5" alt="GitHub stats"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nytsoul&layout=compact&hide_border=true&bg_color=0B1020&title_color=38BDF8&text_color=CBD5E1&langs_count=8" alt="Most used languages"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nytsoul&layout=compact&langs_count=8&hide_border=true&bg_color=080D1B&title_color=67E8F9&text_color=C9D5E5" alt="Most used languages"/>
 
 <br/><br/>
 
-<img width="65%" src="https://streak-stats.demolab.com?user=nytsoul&theme=transparent&hide_border=true&background=0B1020&ring=38BDF8&fire=A78BFA&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=64748B" alt="GitHub streak"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=nytsoul&hide_border=true&background=080D1B&ring=67E8F9&fire=A78BFA&currStreakLabel=67E8F9&sideLabels=C9D5E5&dates=94A3B8" alt="GitHub contribution streak"/>
 
 </div>
 
@@ -192,9 +173,11 @@ A project exploring AI-assisted approaches to digital security.
 
 <div align="center">
 
-## 05 — CONTRIBUTION TIMELINE
+## ◈  CONTRIBUTION SNAKE
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nytsoul&bg_color=0B1020&color=CBD5E1&line=38BDF8&point=A78BFA&area=true&area_color=172554&hide_border=true&custom_title=CODE%20%7C%20CREATE%20%7C%20CONTRIBUTE" alt="GitHub contribution activity"/>
+*Watch the contribution snake move through my GitHub activity.*
+
+<img width="100%" src="https://raw.githubusercontent.com/nytsoul/nytsoul/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake"/>
 
 </div>
 
@@ -202,9 +185,17 @@ A project exploring AI-assisted approaches to digital security.
 
 <div align="center">
 
-## 06 — BEYOND THE CODE
+## ◈  ACTIVITY TRANSMISSION
 
-*Three principles behind my development journey.*
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nytsoul&bg_color=080D1B&color=C9D5E5&line=22D3EE&point=A78BFA&area=true&area_color=172554&hide_border=true&custom_title=MY%20GITHUB%20ACTIVITY" alt="GitHub activity graph"/>
+
+</div>
+
+---
+
+<div align="center">
+
+## ◈  WHAT DRIVES ME
 
 </div>
 
@@ -212,63 +203,52 @@ A project exploring AI-assisted approaches to digital security.
 <tr>
 <td width="33%" align="center">
 
-### 🧠
+<img src="https://img.shields.io/badge/01-38BDF8?style=for-the-badge" alt="01"/>
 
-**EXPLORE**
+### DISCOVER
 
-New technologies and intelligent systems.
-
-</td>
-<td width="33%" align="center">
-
-### ⚡
-
-**BUILD**
-
-Practical products and useful solutions.
+Explore new technologies and challenge assumptions.
 
 </td>
 <td width="33%" align="center">
 
-### 🚀
+<img src="https://img.shields.io/badge/02-8B5CF6?style=for-the-badge" alt="02"/>
 
-**GROW**
+### CREATE
 
-Improve, experiment and collaborate.
+Turn ideas into useful products and experiences.
+
+</td>
+<td width="33%" align="center">
+
+<img src="https://img.shields.io/badge/03-10B981?style=for-the-badge" alt="03"/>
+
+### EVOLVE
+
+Keep learning, improving and sharing.
 
 </td>
 </tr>
 </table>
 
-### Currently interested in
-
-- AI-powered applications and machine learning.
-- Scalable full-stack architecture.
-- Innovative software products.
-- Open-source development and collaboration.
-
 ---
 
 <div align="center">
 
-## 07 — LET'S CONNECT
+## ◈  LET'S BUILD SOMETHING
 
-*Good ideas become better when people build together.*
+*Have an idea, an opportunity or an interesting problem? Let's connect.*
 
-<br/>
-
-<a href="https://nytsoul.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit%20My%20Website-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-
-<a href="https://www.linkedin.com/in/neshun-r-309b1b37b/"><img src="https://img.shields.io/badge/LINKEDIN-Lets%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-
-<a href="mailto:neshun7413@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Say%20Hello-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://nytsoul.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/neshun-r-309b1b37b/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:neshun7413@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Say%20Hello-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:3730A3,50:142B4A,100:080B16&fontColor=E0F7FF" alt="Footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:050816&height=140&section=footer&animation=twinkling" alt="Animated footer"/>
 
-### DREAM BIG · BUILD SMART · MAKE AN IMPACT
+### `LEARN / BUILD / REPEAT`
 
-<sub>Designed and developed by Neshun R · © 2026</sub>
+<sub>Designed with curiosity by Neshun R · 2026</sub>
 
 </div>
