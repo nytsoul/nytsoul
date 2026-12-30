@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 112" width="440" height="112" role="img" aria-label="INCOGVIA — WEB · DIGITAL SOLUTIONS">
+  <defs>
+    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="60%" stop-color="#0A162D"/>
+      <stop offset="100%" stop-color="#102A43"/>
+    </linearGradient>
+    <linearGradient id="pgrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="pshim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="pglow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="pclip"><rect x="1" y="1" width="438" height="110" rx="12"/></clipPath>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+    .sans { font-family: 'Inter','Segoe UI',system-ui,-apple-system,sans-serif; }
+    .shim { animation: sh 4.6s linear infinite; }
+    .pulse { animation: pl 2.2s ease-in-out infinite; }
+    .ring { transform-box: fill-box; transform-origin: center; animation: rot 12s linear infinite; }
+    .bar { stroke-dasharray: 420; animation: br 5s ease-in-out infinite alternate; }
+    @keyframes sh { 0% { transform: translateX(-180px); } 100% { transform: translateX(520px); } }
+    @keyframes pl { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+    @keyframes rot { to { transform: rotate(360deg); } }
+    @keyframes br { 0% { stroke-dashoffset: 300; opacity: 0.4; } 60%, 100% { stroke-dashoffset: 0; opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g clip-path="url(#pclip)">
+    <rect x="1" y="1" width="438" height="110" rx="12" fill="url(#pbg)"/>
+    <polygon class="shim" points="0,0 130,0 85,112 -45,112" fill="url(#pshim)"/>
+
+    <!-- Left Orbital Icon Node -->
+    <g transform="translate(22, 26)">
+      <circle class="ring" cx="28" cy="28" r="25" fill="none" stroke="#06B6D4" stroke-width="1.3" stroke-dasharray="10 6" opacity="0.65"/>
+      <circle cx="28" cy="28" r="20" fill="#060E20" stroke="#102A43" stroke-width="1.2"/>
+      <g transform="translate(8, 15)" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" filter="url(#pglow)">
+        <path d="M12 4h16v12H12z M16 20h8 M20 16v4"/>
+      </g>
+    </g>
+
+    <!-- Index & Category Tag -->
+    <text class="mono" x="94" y="39" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="#06B6D4">01 // WEB · DIGITAL SOLUTIONS</text>
+
+    <!-- Live Pill -->
+    <rect x="364" y="22" width="56" height="20" rx="10" fill="#071328" stroke="#06B6D4" stroke-opacity="0.6" stroke-width="1"/>
+    <circle class="pulse" cx="376" cy="32" r="3" fill="#38BDF8" filter="url(#pglow)"/>
+    <text class="mono" x="385" y="35.5" font-size="9.5" font-weight="700" fill="#E0F7FF">LIVE</text>
+
+    <!-- Project Title -->
+    <text class="sans" x="94" y="74" font-size="26" font-weight="800" letter-spacing="2.5" fill="#E0F7FF">INCOGVIA</text>
+
+    <!-- Animated Bottom Accent Trace -->
+    <line x1="94" y1="90" x2="418" y2="90" stroke="#102A43" stroke-width="1.5"/>
+    <line class="bar" x1="94" y1="90" x2="418" y2="90" stroke="url(#pgrad)" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Outer Border -->
+    <rect x="1" y="1" width="438" height="110" rx="12" fill="none" stroke="url(#pgrad)" stroke-opacity="0.5" stroke-width="1.3"/>
+  </g>
+</svg>

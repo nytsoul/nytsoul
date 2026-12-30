@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 210" width="1000" height="210" role="img" aria-label="Futuristic animated activity transmission waveform">
+  <defs>
+    <linearGradient id="actBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="55%" stop-color="#081226"/>
+      <stop offset="100%" stop-color="#0E1E38"/>
+    </linearGradient>
+
+    <linearGradient id="actBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.7"/>
+    </linearGradient>
+
+    <linearGradient id="waveCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.1"/>
+      <stop offset="30%" stop-color="#38BDF8" stop-opacity="1"/>
+      <stop offset="70%" stop-color="#67E8F9" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <linearGradient id="waveCyanFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#050816" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="waveViolet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.08"/>
+      <stop offset="35%" stop-color="#A78BFA" stop-opacity="0.95"/>
+      <stop offset="75%" stop-color="#8B5CF6" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.08"/>
+    </linearGradient>
+
+    <linearGradient id="radarSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="actGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#102A43" stroke-width="0.7" stroke-opacity="0.5"/>
+    </pattern>
+
+    <filter id="actGlow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="actClip">
+      <rect x="1" y="1" width="998" height="208" rx="14"/>
+    </clipPath>
+
+    <clipPath id="waveBox">
+      <rect x="230" y="46" width="744" height="138" rx="8"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+    .spin-cw { transform-box: fill-box; transform-origin: center; animation: spinCw 9s linear infinite; }
+    .spin-ccw { transform-box: fill-box; transform-origin: center; animation: spinCcw 14s linear infinite; }
+    .radar { transform-origin: 118px 114px; animation: spinCw 5.5s linear infinite; }
+    .live-dot { animation: dotPulse 1.8s ease-in-out infinite; }
+    .packet1 { animation: pkt 4.2s linear infinite; }
+    .packet2 { animation: pkt 5.6s linear infinite -2.1s; }
+    @keyframes spinCw { to { transform: rotate(360deg); } }
+    @keyframes spinCcw { to { transform: rotate(-360deg); } }
+    @keyframes dotPulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+    @keyframes pkt {
+      0% { transform: translateX(0px); opacity: 0; }
+      12% { opacity: 1; }
+      88% { opacity: 1; }
+      100% { transform: translateX(730px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <g clip-path="url(#actClip)">
+    <!-- Backdrop & Grid -->
+    <rect width="1000" height="210" fill="url(#actBg)"/>
+    <rect width="1000" height="210" fill="url(#actGrid)"/>
+
+    <!-- Top Telemetry Bar -->
+    <rect x="0" y="0" width="1000" height="36" fill="#060E1F" fill-opacity="0.88"/>
+    <line x1="0" y1="36" x2="1000" y2="36" stroke="#102A43" stroke-width="1"/>
+    <text class="mono" x="24" y="22" font-size="11.5" font-weight="600" letter-spacing="2" fill="#38BDF8">◈  SIGNAL STREAM // NYTSOUL TELEMETRY</text>
+
+    <!-- Live Pill -->
+    <rect x="854" y="8" width="122" height="20" rx="10" fill="#0B1930" stroke="#06B6D4" stroke-opacity="0.6" stroke-width="1"/>
+    <circle class="live-dot" cx="870" cy="18" r="3.5" fill="#22D3EE"/>
+    <text class="mono" x="882" y="21.5" font-size="10" font-weight="700" letter-spacing="1.2" fill="#E0F7FF">TRANSMITTING</text>
+
+    <!-- Left Orbital Radar Core -->
+    <g>
+      <circle cx="118" cy="114" r="62" fill="#060D1E" stroke="#102A43" stroke-width="1.2"/>
+      <circle class="spin-cw" cx="118" cy="114" r="52" fill="none" stroke="#06B6D4" stroke-width="1.4" stroke-dasharray="18 10 6 10" opacity="0.75"/>
+      <circle class="spin-ccw" cx="118" cy="114" r="38" fill="none" stroke="#8B5CF6" stroke-width="1.5" stroke-dasharray="28 14" opacity="0.8"/>
+      <circle cx="118" cy="114" r="22" fill="none" stroke="#38BDF8" stroke-width="1" opacity="0.4"/>
+      <line x1="56" y1="114" x2="180" y2="114" stroke="#102A43" stroke-width="1"/>
+      <line x1="118" y1="52" x2="118" y2="176" stroke="#102A43" stroke-width="1"/>
+      <path class="radar" d="M118,114 L118,62 A52,52 0 0,1 163,88 Z" fill="url(#radarSweep)" opacity="0.65"/>
+      <circle class="live-dot" cx="118" cy="114" r="6" fill="#38BDF8" filter="url(#actGlow)"/>
+      <circle cx="118" cy="114" r="2.5" fill="#E0F7FF"/>
+      <text class="mono" x="118" y="194" text-anchor="middle" font-size="9.5" letter-spacing="2" fill="#94A3B8">CORE SYNC</text>
+    </g>
+
+    <!-- Waveform Console Frame -->
+    <rect x="230" y="48" width="744" height="136" rx="10" fill="#040814" fill-opacity="0.7" stroke="#102A43" stroke-width="1.2"/>
+    <line x1="242" y1="116" x2="962" y2="116" stroke="#102A43" stroke-width="1" stroke-dasharray="4 6"/>
+
+    <!-- Animated Signal Waves -->
+    <g clip-path="url(#waveBox)">
+      <!-- Area Fill -->
+      <path fill="url(#waveCyanFill)">
+        <animate attributeName="d" dur="6.5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"
+          values="M230,126 C295,70 355,162 425,112 C495,62 555,164 625,108 C695,52 755,158 830,114 C895,74 935,142 974,112 L974,186 L230,186 Z;
+                  M230,114 C295,160 355,68 425,118 C495,166 555,66 625,120 C695,166 755,70 830,116 C895,154 935,84 974,122 L974,186 L230,186 Z;
+                  M230,126 C295,70 355,162 425,112 C495,62 555,164 625,108 C695,52 755,158 830,114 C895,74 935,142 974,112 L974,186 L230,186 Z"/>
+      </path>
+
+      <!-- Secondary Violet Harmonic -->
+      <path fill="none" stroke="url(#waveViolet)" stroke-width="2" filter="url(#actGlow)">
+        <animate attributeName="d" dur="8.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"
+          values="M230,112 C300,158 370,74 445,122 C520,168 585,72 660,116 C735,160 800,76 875,118 C925,146 950,92 974,116;
+                  M230,128 C300,78 370,158 445,106 C520,60 585,158 660,112 C735,68 800,156 875,110 C925,82 950,138 974,110;
+                  M230,112 C300,158 370,74 445,122 C520,168 585,72 660,116 C735,160 800,76 875,118 C925,146 950,92 974,116"/>
+      </path>
+
+      <!-- Primary Cyan Wave -->
+      <path fill="none" stroke="url(#waveCyan)" stroke-width="2.6" filter="url(#actGlow)">
+        <animate attributeName="d" dur="6.5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"
+          values="M230,126 C295,70 355,162 425,112 C495,62 555,164 625,108 C695,52 755,158 830,114 C895,74 935,142 974,112;
+                  M230,114 C295,160 355,68 425,118 C495,166 555,66 625,120 C695,166 755,70 830,116 C895,154 935,84 974,122;
+                  M230,126 C295,70 355,162 425,112 C495,62 555,164 625,108 C695,52 755,158 830,114 C895,74 935,142 974,112"/>
+      </path>
+
+      <!-- Flowing Telemetry Packets -->
+      <rect class="packet1" x="235" y="114.5" width="32" height="3" rx="1.5" fill="#67E8F9" filter="url(#actGlow)"/>
+      <rect class="packet2" x="235" y="114.5" width="24" height="3" rx="1.5" fill="#A78BFA" filter="url(#actGlow)"/>
+    </g>
+
+    <!-- Bottom Axis Labels -->
+    <text class="mono" x="242" y="196" font-size="9.5" letter-spacing="1.5" fill="#64748B">CH-01 // CYAN CARRIER</text>
+    <text class="mono" x="602" y="196" text-anchor="middle" font-size="9.5" letter-spacing="1.5" fill="#64748B">CH-02 // VIOLET HARMONIC</text>
+    <text class="mono" x="968" y="196" text-anchor="end" font-size="9.5" letter-spacing="1.5" fill="#67E8F9">LATENCY: NOMINAL</text>
+
+    <!-- Outer Border -->
+    <rect x="1" y="1" width="998" height="208" rx="14" fill="none" stroke="url(#actBorder)" stroke-width="1.5"/>
+  </g>
+</svg>

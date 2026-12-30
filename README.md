@@ -146,48 +146,56 @@ I enjoy exploring ideas, learning new technologies and turning concepts into wor
 <tr>
 <td width="50%" valign="top">
 
-### 🌐 INCOGVIA
+<a href="https://www.incogvia.in/"><img width="100%" src="assets/proj-incogvia.svg" alt="INCOGVIA — Web &amp; Digital Solutions"/></a>
+
+<br/>
 
 <img src="https://img.shields.io/badge/WEB-DIGITAL%20SOLUTIONS-06B6D4?style=flat-square" alt="Web project"/>
 
 A digital venture focused on creating useful web experiences and technology solutions.
 
-<a href="https://www.incogvia.in/">↗ VISIT INCOGVIA</a>
+<a href="https://www.incogvia.in/"><strong>↗ VISIT INCOGVIA</strong></a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🌱 AGROVERSE
+<a href="https://agroverse-teal.vercel.app/"><img width="100%" src="assets/proj-agroverse.svg" alt="AGROVERSE — AgriTech Innovation"/></a>
+
+<br/>
 
 <img src="https://img.shields.io/badge/AGRITECH-INNOVATION-16A34A?style=flat-square" alt="AgriTech project"/>
 
 An agriculture-oriented project exploring technology-driven solutions for farming.
 
-<a href="https://agroverse-teal.vercel.app/">↗ EXPLORE AGROVERSE</a>
+<a href="https://agroverse-teal.vercel.app/"><strong>↗ EXPLORE AGROVERSE</strong></a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 COGNIRAD
+<a href="https://cognirad.vercel.app/"><img width="100%" src="assets/proj-cognirad.svg" alt="COGNIRAD — AI Intelligent Systems"/></a>
+
+<br/>
 
 <img src="https://img.shields.io/badge/AI-INTELLIGENT%20SYSTEMS-8B5CF6?style=flat-square" alt="AI project"/>
 
 An AI-oriented project exploring intelligent digital experiences.
 
-<a href="https://cognirad.vercel.app/">↗ EXPLORE COGNIRAD</a>
+<a href="https://cognirad.vercel.app/"><strong>↗ EXPLORE COGNIRAD</strong></a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🛡️ GUARDAI
+<a href="https://guard-ai-snowy.vercel.app/"><img width="100%" src="assets/proj-guardai.svg" alt="GUARDAI — AI Digital Security"/></a>
+
+<br/>
 
 <img src="https://img.shields.io/badge/AI-SECURITY-0EA5E9?style=flat-square" alt="Security project"/>
 
 A project exploring AI-assisted approaches to digital security.
 
-<a href="https://guard-ai-snowy.vercel.app/">↗ EXPLORE GUARDAI</a>
+<a href="https://guard-ai-snowy.vercel.app/"><strong>↗ EXPLORE GUARDAI</strong></a>
 
 </td>
 </tr>
@@ -226,7 +234,7 @@ A project exploring AI-assisted approaches to digital security.
 
 *Watch the contribution snake move through my GitHub activity.*
 
-<img width="100%" src="https://raw.githubusercontent.com/nytsoul/nytsoul/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake"/>
+<img width="100%" src="assets/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake"/>
 
 </div>
 
@@ -236,7 +244,7 @@ A project exploring AI-assisted approaches to digital security.
 
 <img width="100%" src="assets/heading-activity.svg" alt="◈ ACTIVITY TRANSMISSION"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nytsoul&bg_color=080D1B&color=C9D5E5&line=22D3EE&point=A78BFA&area=true&area_color=172554&hide_border=true&custom_title=MY%20GITHUB%20ACTIVITY" alt="GitHub activity graph"/>
+<img width="100%" src="assets/activity-pulse.svg" alt="Animated neural signal activity transmission"/>
 
 </div>
 
